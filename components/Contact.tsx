@@ -63,7 +63,7 @@ export default function Contact() {
                 className="flex items-center gap-4 p-4 bg-green-50 dark:bg-green-900/20 rounded-xl border border-green-200 dark:border-green-800"
               >
                 <div className="p-3 bg-green-500 rounded-full text-white">
-                  <Wechat size={24} />
+                  <Smartphone size={24} />
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-900 dark:text-white mb-1">
