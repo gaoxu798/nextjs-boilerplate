@@ -46,7 +46,7 @@ export default function Skills() {
   return (
     <section id="skills" className="py-20 bg-white dark:bg-gray-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        { /* Section Header */ }
+        {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -63,7 +63,7 @@ export default function Skills() {
           </p>
         </motion.div>
 
-        <!-- Skills Grid -->
+        {/* Skills Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {skills.map((group, groupIndex) => (
             <motion.div
@@ -76,9 +76,9 @@ export default function Skills() {
             >
               {/* Category Header */}
               <div className="flex items-center gap-3 mb-6">
-                <theGr> className={`p-2 rounded-lg bg-gradient-to-r ${group.items[0].color} text-white`}>
+                <div className={`p-2 rounded-lg bg-gradient-to-r ${group.items[0].color} text-white`}>
                   <group.icon size={24} />
-                </theGr>
+                </div>
                 <h3 className="text-xl font-semibold text-gray-800 dark:text-gray-200">
                   {group.category}
                 </h3>
